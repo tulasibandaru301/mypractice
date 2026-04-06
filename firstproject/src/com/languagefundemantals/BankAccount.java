@@ -16,4 +16,18 @@ public class BankAccount {
 		
 }
 
+	public void withdraw(double wdAmount) {
+	System.out.println("wdammount");
+		
+	}
+
+	public void checkBalance() {
+		System.out.println("wdammount");
+		
+	}
+
+	public void deposit(double depAmount) {
+		System.out.println("wdammount");		
+	}
+
 }
